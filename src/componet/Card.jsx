@@ -13,6 +13,7 @@ const Card = (prop) => {
                 <h4>{prop.number}</h4>
                 <h4>{prop.email}</h4>
             </div>
+            <button onClick={prop.onDelete} className='w-fit h-fit self-center px-2 py-1 rounded-md bg-red-700 text-sm font-semibold border-2 active:scale-95'>Delete</button>
         </div>
     )
 }
